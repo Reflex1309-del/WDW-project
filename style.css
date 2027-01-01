@@ -1,0 +1,312 @@
+:root {
+  --ink: #202b27;
+  --muted: #6c756f;
+  --paper: #fbf9f4;
+  --green: #315b49;
+  --gold: #e6b75c;
+  --line: #e7e2d8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px max(6vw, 24px);
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  color: var(--green);
+  font-size: 1.35rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font: 0.9rem Arial, sans-serif;
+}
+
+nav a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+.hero {
+  padding: 72px 24px 64px;
+  text-align: center;
+  background: linear-gradient(135deg, #eaf0e8, #f7f1e4);
+}
+
+.eyebrow {
+  color: var(--green);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font: bold 0.75rem Arial, sans-serif;
+}
+
+h1 {
+  max-width: 760px;
+  margin: 14px auto;
+  font-size: clamp(2.2rem, 6vw, 4.4rem);
+  line-height: 1.04;
+}
+
+.hero p {
+  max-width: 540px;
+  margin: 0 auto;
+  color: #526159;
+  font: 1.05rem/1.6 Arial, sans-serif;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 52px 24px;
+}
+
+.section-head {
+  margin-bottom: 22px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.section-head p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font: 0.95rem Arial, sans-serif;
+}
+
+.books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.book {
+  padding: 14px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.cover {
+  height: 190px;
+  display: grid;
+  place-content: center;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  font-size: 1.55rem;
+  line-height: 1.1;
+}
+
+.cover small {
+  display: block;
+  margin-top: 12px;
+  font: 0.75rem Arial, sans-serif;
+  opacity: 0.85;
+}
+
+.book h3 {
+  margin: 15px 0 5px;
+  font-size: 1.22rem;
+}
+
+.author,
+.rating {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font: 0.88rem Arial, sans-serif;
+}
+
+.rating {
+  color: #8b6518;
+}
+
+details {
+  margin-top: 12px;
+}
+
+summary {
+  display: block;
+  padding: 10px;
+  border: 1px solid var(--green);
+  border-radius: 6px;
+  color: var(--green);
+  text-align: center;
+  font: 0.9rem Arial, sans-serif;
+  cursor: pointer;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary:hover {
+  background: #eff4ef;
+}
+
+details[open] summary {
+  margin-bottom: 12px;
+}
+
+.page {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: #fbf9f4;
+  border-left: 3px solid var(--gold);
+  border-radius: 4px;
+}
+
+.page h4 {
+  margin: 0;
+  color: var(--green);
+  font: bold 0.82rem Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.page p {
+  margin: 7px 0 0;
+  color: #505a54;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+.review-area {
+  margin-top: 52px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.panel {
+  padding: 26px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+label {
+  display: block;
+  margin: 15px 0 7px;
+  font: bold 0.9rem Arial, sans-serif;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d8d5ce;
+  border-radius: 6px;
+  background: white;
+}
+
+textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.submit-look {
+  margin-top: 16px;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--green);
+  color: white;
+  cursor: pointer;
+}
+
+.note {
+  color: var(--muted);
+  font: 0.85rem/1.5 Arial, sans-serif;
+}
+
+.review-card {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.review-card:last-child {
+  border: 0;
+}
+
+.review-card p {
+  margin: 7px 0 0;
+  color: #525b55;
+  line-height: 1.5;
+}
+
+.review-card small {
+  color: #8b6518;
+  font-family: Arial, sans-serif;
+}
+
+footer {
+  padding: 26px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  font: 0.85rem Arial, sans-serif;
+}
+
+@media (max-width: 650px) {
+  .topbar {
+    align-items: flex-start;
+    gap: 14px;
+    flex-direction: column;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 52px 20px;
+  }
+
+  .review-area {
+    grid-template-columns: 1fr;
+  }
+}
